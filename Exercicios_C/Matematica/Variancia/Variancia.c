@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <math.h>
 
-int main_1() {
+int main() {
     float media = 0;
 
     float soma = 0;

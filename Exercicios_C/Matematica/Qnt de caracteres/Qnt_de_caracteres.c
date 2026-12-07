@@ -3,7 +3,7 @@
 #include <ctype.h>
 
 #define TAM 250
-int main1(){
+int main(){
     int caseSensitive = 0;
     char texto[TAM+1];
     char letra;

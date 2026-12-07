@@ -19,7 +19,7 @@ int achar_maior_freq(Classe* faixa, int qnt) {
     return indice;
 }
 
-int main2() {
+int main() {
 
     Classe faixa_salarial[] = {
         {0, 2, 10000},
