@@ -2,7 +2,7 @@
 #include <stdlib.h>
 
 int main() {
-    char caminho[100] = "../texto.txt";
+    char caminho[100] = "../../arquivos/texto.txt";
     FILE* arquivo;
     char texto[100];
 
